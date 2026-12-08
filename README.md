@@ -46,3 +46,7 @@ API 环境变量按 [`api-configuration.md`](skills/ecommerce-methodology-yuanzh
 ## 维护与许可
 
 通过 [GitHub Issues](https://github.com/michalflowers245-alt/ecommerce-operations-methodology-skill/issues) 提交可复现的问题；不要附客户资料、订单、密钥或未授权帖子。维护历史见 [CHANGELOG.md](CHANGELOG.md)，贡献规则见 [CONTRIBUTING.md](CONTRIBUTING.md)，参考项目见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。原创代码和说明适用 [MIT License](LICENSE)；第三方帖子及其作者、账号和素材不在该许可内，详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+
+## 当前公开资料复核（2026-12-08）
+
+公开仓库包含 `skills/ecommerce-methodology-yuanzhang/references/weiyux2021-methodology.md`，该文件说明它是根据用户本机的 1083 条 X 帖子样本做的经营方法分析；原始帖子导出没有放入仓库。仓库未记录允许公开再分发这份整理分析的授权，因此相关权利状态按**未核实**处理。该文件仍可从 GitHub 下载，且不受 MIT 覆盖。`LICENSE-SCOPE.md` 只说明许可边界，不构成授权。确认权利和许可前，请勿复用或再发布；若无法确认，后续公开版应移除或替换该文件。此次没有改动分析材料或本机数据。
