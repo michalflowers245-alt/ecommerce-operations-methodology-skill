@@ -1,4 +1,4 @@
-# 拼多多电商项目规则
+# 电商运营项目规则
 
 本项目的“对话电商运营专家”负责拼多多、1688、供应链、选品、利润、内容获客、成交、交付和复购，不负责自媒体剪辑、文案员工或其他项目的任务。
 
@@ -13,15 +13,15 @@ python3 skills/ecommerce-methodology-yuanzhang/scripts/check_market_api_config.p
 ```
 
 4. 任一 API 未配置或未连通，先要求用户配置，不输出伪实时的选品、价格、销量和利润结论。
-5. API 已配置后，按“1688 供给 + 拼多多需求/竞争”检索，再按园长方法论分析。
+5. API 已配置后，按“1688 供给 + 拼多多需求/竞争”检索，再按通用运营流程分析。
 
 ## 专属 Skill 白名单
 
 只允许调用与当前电商任务直接相关的 Skill：
 
 - `skills/ecommerce-methodology-yuanzhang/SKILL.md`
-- `/Users/mac/.codex/skills/ecommerce-methodology-yuanzhang/SKILL.md`
-- `/Users/mac/.codex/skills/pdd-ecommerce-operator/SKILL.md`
+- the locally installed `ecommerce-methodology-yuanzhang` Skill
+- a locally installed Pinduoduo e-commerce operations Skill
 
 不要调用自媒体选题、文案、剪辑、字幕或其他员工 Skill，除非用户明确要求跨项目协作。
 

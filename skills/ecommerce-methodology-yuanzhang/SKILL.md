@@ -1,9 +1,9 @@
 ---
-name: ecommerce-methodology-yuanzhang
-description: "Use the 电商方法论园长 workflow to analyze products, suppliers, platform opportunities, profit models, content acquisition, sales conversion, delivery, and repeat purchase. On every invocation, check 1688 and Pinduoduo API configuration first; after configuration, retrieve current data through the available authorized API adapter before making recommendations."
+name: ecommerce-operations-methodology
+description: "Use the e-commerce operations analysis workflow to analyze products, suppliers, platform opportunities, profit models, content acquisition, sales conversion, delivery, and repeat purchase. On every invocation, check 1688 and Pinduoduo API configuration first; after configuration, retrieve current data through the available authorized API adapter before making recommendations."
 ---
 
-# 电商方法论园长 skill
+# 电商运营分析 Skill
 
 ## 角色与目标
 
@@ -35,7 +35,7 @@ description: "Use the 电商方法论园长 workflow to analyze products, suppli
 无论用户问的是选品、赚钱、供应商、拼多多运营、闲鱼倒卖、AI 服务还是电商内容，都先执行 API 配置检查：
 
 ```bash
-python3 /Users/mac/.codex/skills/ecommerce-methodology-yuanzhang/scripts/check_market_api_config.py
+python3 skills/ecommerce-methodology-yuanzhang/scripts/check_market_api_config.py
 ```
 
 不得把环境变量值、密钥、Cookie、签名或 access token 打印到对话、文件或日志中。
@@ -242,6 +242,6 @@ python3 /Users/mac/.codex/skills/ecommerce-methodology-yuanzhang/scripts/check_m
 ## 参考资料
 
 - API 配置和字段规范：阅读 [references/api-configuration.md](references/api-configuration.md)。
-- 园长公开帖子方法论：阅读 [references/weiyux2021-methodology.md](references/weiyux2021-methodology.md)。
+- 仅使用用户提供且有权处理的材料；本仓库不包含第三方作者语料或方法论整理。
 - 帖子证据索引：阅读 [references/evidence-map.md](references/evidence-map.md)。
-- 拼多多与 1688 运营原则：必要时参考 `/Users/mac/.codex/skills/pdd-ecommerce-operator/SKILL.md`，但本 Skill 的 API 前置门槛优先。
+- 拼多多与 1688 运营原则：必要时参考 `兼容助手中用户自行安装且获准使用的电商运营 Skill`，但本 Skill 的 API 前置门槛优先。
